@@ -4,7 +4,7 @@ This is my Arch Linux installation guide based off of the wiki available at: htt
 
 _fdisk -l_
 
-Setup the partition table for Arch
+### Setup the partition table for Arch
 
 _cfdisk /dev/sda_
 
@@ -20,7 +20,7 @@ Select _"dos"_
 
 **[Quit]**
 
-After setting it up check that the partition table is correct.
+###After setting it up check that the partition table is correct.
 
 _fdisk -l_
 
@@ -32,7 +32,7 @@ _swapon /dev/sda2_
 
 _mkfs.ext4 /dev/sda3_
 
-Mount the paritions
+###Mount the paritions
 
 _mount /dev/sda3 /mnt_
 
@@ -40,7 +40,7 @@ _mkdir /mnt/boot /mnt/var /mnt/home_
 
 _mount /dev/sda1 /mnt/boot_
 
-Setup core system
+###Setup core system
 
 _pacstrap /mnt base base-devel_
 
