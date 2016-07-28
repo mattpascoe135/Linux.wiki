@@ -40,4 +40,8 @@ _mkdir /mnt/boot /mnt/var /mnt/home_
 
 _mount /dev/sda1 /mnt/boot_
 
+Setup core system
+
 _pacstrap /mnt base base-devel_
+
+_pacman -Syu_
