@@ -10,15 +10,15 @@ _cfdisk /dev/sda_
 
 Select _"dos"_
 
-[New] -> 1G -> [Primary] -> [Bootable]
+**[New] -> 1G -> [Primary] -> [Bootable]**
 
-[New] -> 2G -> [Primary] -> [Type] -> Linux swap / Solaris
+**[New] -> 2G -> [Primary] -> [Type] -> Linux swap / Solaris**
 
-[New] -> default -> [Primary]
+**[New] -> default -> [Primary]**
 
-[Write]
+**[Write]**
 
-[Quit]
+**[Quit]**
 
 After setting it up check that the partition table is correct.
 
