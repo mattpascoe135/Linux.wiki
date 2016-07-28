@@ -49,3 +49,4 @@ _pacstrap /mnt base base-devel_
 
 _pacman -Syu_
 
+_pacstrap /mnt grub-bios
