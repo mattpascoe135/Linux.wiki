@@ -49,4 +49,6 @@ _pacstrap /mnt base base-devel_
 
 _pacman -Syu_
 
-_pacstrap /mnt grub-bios
+_pacstrap /mnt grub-bios_
+
+_genfstab -p /mnt >> /mnt/etc/fstab_
