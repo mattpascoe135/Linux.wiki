@@ -2,6 +2,9 @@
 ## Installation Steps (VMware Setup)
 This is my Arch Linux installation guide based off of the wiki available at: https://wiki.archlinux.org/index.php/beginners'_guide.
 
+**Note: 
+This install guide is for "archlinux-2016.07.01-dual.iso" file
+
 _fdisk -l_
 
 ### Setup the partition table for Arch
@@ -45,3 +48,4 @@ _mount /dev/sda1 /mnt/boot_
 _pacstrap /mnt base base-devel_
 
 _pacman -Syu_
+
