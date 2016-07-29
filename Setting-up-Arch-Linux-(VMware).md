@@ -145,7 +145,7 @@ _ip addr_
 And: _ping www.google.com_
 
 ###setup VMWare tools
-_sudo pacman -Yss net-tools gtkmm_
+_sudo pacman -Syy net-tools gtkmm_
 
 _sudo pacman -Syy open-vm-tools_
 
