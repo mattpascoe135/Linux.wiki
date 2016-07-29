@@ -77,6 +77,7 @@ _enter password_
 
 _reboot_
 
+#Setup Internet Connection
 The system will reboot
 
 _root_
@@ -94,7 +95,7 @@ _ip addr_
 
 And: _ping www.google.com_
 
-Add "matt" to the sudo account
+#Add account to the sudo account
 
 _nano /etc/sudoers_
 
@@ -102,6 +103,53 @@ Under _root ALL=(ALL) ALL_ add _matt ALL=(ALL) ALL_
 
 Save and exit nano
 
+#install Gnome DME
+
+_pacman -S xorg_
+
+"Enter", "Enter"
+
+And install the packages
+
+_pacman -S xterm xorg-xclock xorg-twm xorg-xinit xorg-server-utils_
+
+_pacman -Syy gnome gnome-extra gnome-tweak-tool_
+
+"enter", "enter"
+
+systemctl enable gdm
+
+nano /etc/locale.gen
+
+Uncomment "en_US.UTF-8 UTF-8" and "en_US ISO-8859-1"; afterwards save and exit.
+
+_locale-gen_
+
+_nano /etc/gdm/custom.conf_
+
+Uncomment "WaylandEnable=false", then save and exit.
+
+_reboot_
+
+VM should boot into login GUI, login with username and open up terminal
+
+_localectl set-locale LANG="en_US.UTF-8"_
+
+_reboot_
+
+Check the IP address is still working using:
+_ip addr_
+
+And: _ping www.google.com_
+
+#setup VMWare tools
+_sudo pacman -Yss net-tools gtkmm_
+
+_sudo pacman -Syy open-vm-tools_
+
+_reboot_
+
+And the base installation should be complete, to see additional changes that can be made.
 
 
 
