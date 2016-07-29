@@ -84,8 +84,6 @@ _root_
 
 _hostnamectl set-hostname archlinux_
 
-_ip addr_
-
 _systemctl enable dhcpcd_
 
 _systemctl start dhcpcd_
@@ -127,19 +125,21 @@ Uncomment "en_US.UTF-8 UTF-8" and "en_US ISO-8859-1"; afterwards save and exit.
 
 _locale-gen_
 
+###Setup Gnome to boot by default
+
 _nano /etc/gdm/custom.conf_
 
 Uncomment "WaylandEnable=false", then save and exit.
 
 _reboot_
 
-VM should boot into login GUI, login with username and open up terminal
+VM should now boot into login GUI, login with username and open up terminal
 
 _localectl set-locale LANG="en_US.UTF-8"_
 
 _reboot_
 
-Check the IP address is still working using:
+###Check the IP address is still working using terminal:
 _ip addr_
 
 And: _ping www.google.com_
