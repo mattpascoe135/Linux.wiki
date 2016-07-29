@@ -52,3 +52,57 @@ _pacman -Syu_
 _pacstrap /mnt grub-bios_
 
 _genfstab -p /mnt >> /mnt/etc/fstab_
+
+_arch-chroot /mnt_
+
+*hwclock --systohc --utc*
+
+*mkinitcpio -p linux*
+
+*passwd root*
+_enter password_
+
+*useradd -m -g users -G wheel -s /bin/bash matt*
+
+*passwd matt*
+_enter password_
+
+*grub-install /dev/sda*
+
+*grub-mkconfig -o /boot/grub/grub.cfg*
+
+*exit*
+
+*exit*
+
+_reboot_
+
+The system will reboot
+
+_root_
+
+_hostnamectl set-hostname archlinux_
+
+_ip addr_
+
+_systemctl enable dhcpcd_
+
+_systemctl start dhcpcd_
+
+Check the IP address is working using:
+_ip addr_
+
+And: _ping www.google.com_
+
+Add "matt" to the sudo account
+
+_nano /etc/sudoers_
+
+Under _root ALL=(ALL) ALL_ add _matt ALL=(ALL) ALL_
+
+Save and exit nano
+
+
+
+
+
