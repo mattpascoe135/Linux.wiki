@@ -77,7 +77,7 @@ _enter password_
 
 _reboot_
 
-#Setup Internet Connection
+###Setup Internet Connection
 The system will reboot
 
 _root_
@@ -95,7 +95,7 @@ _ip addr_
 
 And: _ping www.google.com_
 
-#Add account to the sudo account
+###Add account to the sudo account
 
 _nano /etc/sudoers_
 
@@ -103,7 +103,7 @@ Under _root ALL=(ALL) ALL_ add _matt ALL=(ALL) ALL_
 
 Save and exit nano
 
-#install Gnome DME
+###install Gnome DME
 
 _pacman -S xorg_
 
@@ -118,6 +118,8 @@ _pacman -Syy gnome gnome-extra gnome-tweak-tool_
 "enter", "enter"
 
 systemctl enable gdm
+
+###Setup locale
 
 nano /etc/locale.gen
 
@@ -142,7 +144,7 @@ _ip addr_
 
 And: _ping www.google.com_
 
-#setup VMWare tools
+###setup VMWare tools
 _sudo pacman -Yss net-tools gtkmm_
 
 _sudo pacman -Syy open-vm-tools_
