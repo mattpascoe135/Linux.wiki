@@ -1,4 +1,6 @@
 #Install Linux on UEFI System
+Check there is a internet connection by pinging google.com, if it works then continue on
+
 ##Clean the disk
 gdisk /dev/sda
 
@@ -48,3 +50,33 @@ swap
 ENTER, 8300 by default is fine
 
 Name it 'root'
+
+###Create home partition
+[NEW]
+
+ENTER, will fill drive with remainder of space
+
+ENTER, 8300 by default is fine
+
+Name it 'home'
+
+[WRITE]
+
+reboot computer to ensure that it was correctly written too, 'reboot'
+
+Check using 'lsblk' and verify that they are there
+
+##Setup drives
+The boot needs to be a FAT32 
+
+mkfs.fat -F32 /dev/sda1
+
+Setup the swap
+
+mkswap /dev/sda2
+
+swapon /dev/sda2
+
+mkfs.ext4 /dev/sda3
+
+mkfs.ext4 /dev/sda4
