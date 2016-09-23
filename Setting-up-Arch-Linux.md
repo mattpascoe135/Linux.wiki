@@ -10,7 +10,7 @@ gdisk /dev/sda
 
 ENTER: Yes, Yes
 
-##Now recreate the partitions
+##Now create the partitions
 
 cgdisk /dev/sda
 
@@ -80,3 +80,19 @@ swapon /dev/sda2
 mkfs.ext4 /dev/sda3
 
 mkfs.ext4 /dev/sda4
+
+##Installing Linux and Setting it up to boot
+mount /dev/sda3 /mnt
+
+mkdir /mnt/boot /mnt/home
+
+mount /dev/sda1 /mnt/boot
+
+mount /dev/sda4 /mnt/home
+
+Now install Arch
+
+pacstrap -i /mnt base base-devel
+
+
+
